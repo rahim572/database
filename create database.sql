@@ -1,0 +1,1 @@
+ALTER DATABASE mydbs READ ONLY = 0;
